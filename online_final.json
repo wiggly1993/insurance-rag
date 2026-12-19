@@ -1,0 +1,37 @@
+[
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Glasbruch?",
+    "expected":"150",
+    "online_llm_rag":"Der Selbstbehalt bei Glasbruch der Teilkasko beträgt 150 Euro.",
+    "elapsed_time":0.490373042,
+    "llm_judge":true
+  },
+  {
+    "question":"Wie hoch ist die Deckungssumme der Haftpflicht?",
+    "expected":"100 Mio",
+    "online_llm_rag":"Die Deckungssumme der Haftpflicht beträgt 100 Millionen Euro pauschal. Diese Angabe gilt entsprechend den vorliegenden Informationen. Weitere Details sind irrelevant.",
+    "elapsed_time":0.227101875,
+    "llm_judge":true
+  },
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Diebstahl?",
+    "expected":"300",
+    "online_llm_rag":"Der Selbstbehalt bei Diebstahl in der Teilkasko beträgt 300 €.",
+    "elapsed_time":0.233683,
+    "llm_judge":true
+  },
+  {
+    "question":"Wie lange ist die Kündigungsfrist?",
+    "expected":"1 Monat",
+    "online_llm_rag":"Die Kündigungsfrist beträgt 1 Monat zum Ende des Versicherungsjahres. Nach einem Schadensfall ist eine Sonderkündigung innerhalb von 1 Monat möglich.",
+    "elapsed_time":0.218972958,
+    "llm_judge":true
+  },
+  {
+    "question":"Welche Telefonnummer gilt für die Schadensmeldung?",
+    "expected":"0800 123 456",
+    "online_llm_rag":"Für die Schadensmeldung gilt die Telefonnummer: 0800 123 456.",
+    "elapsed_time":0.264967167,
+    "llm_judge":true
+  }
+]

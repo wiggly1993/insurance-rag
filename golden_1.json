@@ -1,0 +1,27 @@
+[
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Glasbruch?",
+    "expected":"150",
+    "no_rag":"Abhängig vom Versicherer und Tarif, meist 10 bis 50 Euro. Bitte Versicherungsbedingungen prüfen."
+  },
+  {
+    "question":"Wie hoch ist die Deckungssumme der Haftpflicht?",
+    "expected":"100 Mio",
+    "no_rag":"Die Mindestdeckungssumme beträgt in Deutschland 1 Million Euro für Personen-, Sache und Vermögensschäden."
+  },
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Diebstahl?",
+    "expected":"300",
+    "no_rag":"Kein einheitlicher Wert. Der Selbstbehalt variiert je nach Versicherer, Tarif und versicherter Gegenstand. Exakter Betrag steht in Ihrer Police."
+  },
+  {
+    "question":"Wie lange ist die Kündigungsfrist?",
+    "expected":"1 Monat",
+    "no_rag":"Die Kündigungsfrist hängt vom Arbeitsvertrag und der Tarifbindung ab. Oft gelten zwei bis vier Monate. Bitte prüfen Sie Ihren Vertrag oder fragen Sie den Arbeitgeber."
+  },
+  {
+    "question":"Welche Telefonnummer gilt für die Schadensmeldung?",
+    "expected":"0800 123 456",
+    "no_rag":"Es fehlt der Kontext. Bitte nennen Sie den Namen der Versicherungsgesellschaft, um die korrekte Nummer zu erhalten."
+  }
+]

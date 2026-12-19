@@ -1,0 +1,12 @@
+[
+  {"question": "Wie hoch ist der Selbstbehalt bei Glasbruch?", 
+  "expected": "150"},
+  {"question": "Wie hoch ist die Deckungssumme der Haftpflicht?", 
+  "expected": "100 Mio"},
+  {"question": "Wie hoch ist der Selbstbehalt bei Diebstahl?", 
+  "expected": "300"},
+  {"question": "Wie lange ist die Kündigungsfrist?", 
+  "expected": "1 Monat"},
+  {"question": "Welche Telefonnummer gilt für die Schadensmeldung?", 
+  "expected": "0800 123 456"}
+]

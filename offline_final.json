@@ -1,0 +1,37 @@
+[
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Glasbruch?",
+    "expected":"150",
+    "offline_llm_rag":"Hmm, leider habe ich nicht genug Informationen, um eine genaue Antwort auf deine Frage \"Wie hoch ist der Selbstbehalt bei Glasbruch?\" zu geben.\n\nAllerdings kann ich einige Dinge klarstellen:\n\n* Bei Glasbruch ist der Selbstbehalt 150 €.\n* Bei Wildschaden und Diebstahl sind der Selbstbehalt ebenfalls 150 €.\n* Bei einem Vollkasko beträgt der Selbstbehalt 500 €, aber wenn man sich für eine Werkstattbindung entscheidet, reduziert sich der Selbstbehalt um 100 €, was ihn auf 400 € bringt.\n* Es gibt keine Informationen über den Selbstbehalt bei Glasbruch für die anderen beiden Kasko-Optionen.\n\nLeider gibt es nicht genug Informationen, um eine genaue Antwort auf deine Frage zu geben.",
+    "elapsed_time":8.308767042,
+    "llm_judge":true
+  },
+  {
+    "question":"Wie hoch ist die Deckungssumme der Haftpflicht?",
+    "expected":"100 Mio",
+    "offline_llm_rag":"Die Deckungssumme der Haftpflicht beträgt 100 Mio. € pauschal.",
+    "elapsed_time":1.178047417,
+    "llm_judge":true
+  },
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Diebstahl?",
+    "expected":"300",
+    "offline_llm_rag":"Leider gibt es keine spezifischen Informationen über den Selbstbehalt bei Diebstahl mit 2 Teilkasko. Es gibt jedoch Informationen über den Selbstbehalt bei anderen Kasko-Typen:\n\n* 3 Vollkasko: Selbstbehalt 500 €, reduziert sich um 100 €, wenn Werkstattbindung bestands hat (also 400 €).\n* 1 Haftpflicht: Deckungssumme 100 Mio. €, keine spezifische Information über Selbstbehalt bei Diebstahl.\n\nEs ist nicht möglich, den Selbstbehalt bei Diebstahl mit 2 Teilkasko genau zu bestimmen.",
+    "elapsed_time":5.930985291,
+    "llm_judge":false
+  },
+  {
+    "question":"Wie lange ist die Kündigungsfrist?",
+    "expected":"1 Monat",
+    "offline_llm_rag":"Es tut mir leid, aber ich kann keine genaue Antwort geben, da die Fragen nicht direkt mit den bereitgestellten Informationen übereinstimmen. Die Informationen bezüglich der Kündigungsfrist sind jedoch klar definiert.\n\nDie Kündigungsfrist beträgt 1 Monat zum Ende des Versicherungsjahres, was bedeutet, dass die Kündigung innerhalb dieser Zeit eingereicht werden kann.",
+    "elapsed_time":4.107474166,
+    "llm_judge":true
+  },
+  {
+    "question":"Welche Telefonnummer gilt für die Schadensmeldung?",
+    "expected":"0800 123 456",
+    "offline_llm_rag":"Leider kann ich keine genaue Telefonnummer für die Schadensmeldung geben, da die Informationen nur eine Telefonnummer (0800 123 456) und die Kosten für die Schadensmeldung (5 Euro) enthalten, aber keine spezifischen Anweisungen oder Kontaktdaten für die Schadensmeldung.\n\nWenn du die Schadensmeldung abgeben möchtest, empfehle ich dir, die Telefonnummer 0800 123 456 zu wählen und die entsprechenden Informationen über die Schädigungen und die erforderlichen Kosten zu teilen.",
+    "elapsed_time":6.1012625,
+    "llm_judge":true
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Glasbruch?",
+    "expected":"150",
+    "no_rag":"Abhängig vom Versicherer und Tarif, meist 10 bis 50 Euro. Bitte Versicherungsbedingungen prüfen.",
+    "rag":"Glasbruch: Selbstbehalt 150 €.",
+    "llm_no_rag":false,
+    "llm_rag":true
+  },
+  {
+    "question":"Wie hoch ist die Deckungssumme der Haftpflicht?",
+    "expected":"100 Mio",
+    "no_rag":"Die Mindestdeckungssumme beträgt in Deutschland 1 Million Euro für Personen-, Sache und Vermögensschäden.",
+    "rag":"Die Haftpflicht hat eine pauschale Deckungssumme von 100 Mio. €. Dies ist die maximum vereinbarte Summe.",
+    "llm_no_rag":true,
+    "llm_rag":true
+  },
+  {
+    "question":"Wie hoch ist der Selbstbehalt bei Diebstahl?",
+    "expected":"300",
+    "no_rag":"Kein einheitlicher Wert. Der Selbstbehalt variiert je nach Versicherer, Tarif und versicherter Gegenstand. Exakter Betrag steht in Ihrer Police.",
+    "rag":"Der Selbstbehalt für Diebstahl beträgt 300 Euro laut der gegebenen Teilkasko-Versicherungsinformationen. (13 words)",
+    "llm_no_rag":false,
+    "llm_rag":true
+  },
+  {
+    "question":"Wie lange ist die Kündigungsfrist?",
+    "expected":"1 Monat",
+    "no_rag":"Die Kündigungsfrist hängt vom Arbeitsvertrag und der Tarifbindung ab. Oft gelten zwei bis vier Monate. Bitte prüfen Sie Ihren Vertrag oder fragen Sie den Arbeitgeber.",
+    "rag":"Die Kündigungsfrist beträgt einen Monat zum Ende des Versicherungsjahres. Bei Schadensfällen gilt eine Sonderkündigungsfrist innerhalb eines Monats.",
+    "llm_no_rag":false,
+    "llm_rag":true
+  },
+  {
+    "question":"Welche Telefonnummer gilt für die Schadensmeldung?",
+    "expected":"0800 123 456",
+    "no_rag":"Es fehlt der Kontext. Bitte nennen Sie den Namen der Versicherungsgesellschaft, um die korrekte Nummer zu erhalten.",
+    "rag":"Die gültige Nummer zur Schadensmeldung ist 0800 123 456.",
+    "llm_no_rag":false,
+    "llm_rag":true
+  }
+]
